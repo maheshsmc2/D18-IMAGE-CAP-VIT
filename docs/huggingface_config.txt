@@ -1,0 +1,3 @@
+# Hugging Face Space Config (Day 18)
+
+streamlit run app.py --server.port $PORT --server.address 0.0.0.0
